@@ -1,0 +1,54 @@
+# Terraform
+.terraform/
+!.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+!terraform.tfvars.example
+.terraform.tfstate.lock.info
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.aws/credentials
+.aws/config
+*.pem
+*.key
+
+# Editors and operating systems
+.idea/
+.vscode/
+!.vscode/extensions.json
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Containers, logs, and local artifacts
+.docker/
+docker-compose.override.yml
+*.log
+.pytest_tmp/
+test-results/

@@ -1,0 +1,11 @@
+# Configure after independently bootstrapping a secured remote state bucket.
+# Use an encrypted, versioned S3 bucket and a supported Terraform state lock.
+terraform {
+  backend "s3" {
+    bucket = "replace-with-bootstrapped-state-bucket"
+    key    = "cloudsentinel/dev/terraform.tfstate"
+    region = "us-east-1"
+    encrypt      = true
+    use_lockfile = true
+  }
+}

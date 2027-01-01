@@ -1,0 +1,11 @@
+# Example only; production values must be reviewed for the target account.
+project_name                     = "cloudsentinel"
+environment                      = "prod"
+aws_region                       = "us-east-1"
+bedrock_model_id                 = "us.anthropic.claude-haiku-5-5"
+bedrock_foundation_model_id      = "anthropic.claude-haiku-5-5"
+remediation_enabled              = false
+allowed_remediation_instance_ids = []
+source_log_group_names           = []
+api_throttle_rate_limit          = 25
+api_throttle_burst_limit         = 50
